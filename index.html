@@ -1,0 +1,3222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siddhiananta Real Estate Group | Premium Land Opportunities</title>
+    <meta name="description" content="Explore residential plots, farmhouse land, industrial land, and agricultural land with Siddhiananta Real Estate Group. Transparent property information and guided site visits.">
+    
+    <!-- Google Fonts: Playfair Display (Headings), Poppins (Body), Noto Sans Devanagari (Hindi Tagline) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* =========================================
+           BRAND COLOR PALETTE (Extracted from Logo)
+           ========================================= */
+        :root {
+            /* Core Brand Colors */
+            --brand-orange: #F58220;
+            --brand-navy: #1F3A5F;
+            --brand-grey: #7A8B99;
+            --brand-tagline: #2C3E50;
+            
+            /* Brochure Neutrals */
+            --bg-ivory: #F8F6F0;
+            --bg-white: #FFFFFF;
+            --text-charcoal: #333333;
+            --text-light: #666666;
+            
+            /* Typography */
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Poppins', sans-serif;
+            --font-hindi: 'Noto Sans Devanagari', sans-serif;
+            
+            /* Layout & Spacing */
+            --container-width: 1200px;
+            --section-padding: 80px 20px;
+            --transition: all 0.3s ease;
+        }
+
+        /* =========================================
+           BASE RESET & TYPOGRAPHY
+           ========================================= */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-charcoal);
+            background-color: var(--bg-ivory);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            color: var(--brand-navy);
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            font-weight: 400;
+            color: var(--text-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            width: 100%;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--brand-navy);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 3rem auto;
+            color: var(--text-light);
+        }
+
+        .brand-accent {
+            color: var(--brand-orange);
+        }
+
+        /* =========================================
+           BUTTONS
+           ========================================= */
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            font-family: var(--font-body);
+            font-weight: 500;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: var(--brand-orange);
+            color: var(--bg-white);
+        }
+
+        .btn-primary:hover {
+            background-color: #d97219;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(245, 130, 32, 0.3);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--bg-white);
+            border-color: var(--bg-white);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--bg-white);
+            color: var(--brand-navy);
+        }
+
+        .btn-navy {
+            background-color: var(--brand-navy);
+            color: var(--bg-white);
+        }
+
+        .btn-navy:hover {
+            background-color: #152944;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(31, 58, 95, 0.3);
+        }
+
+        /* =========================================
+           NAVIGATION BAR (CSS Logo Treatment)
+           ========================================= */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--bg-white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 90px;
+        }
+
+        /* Recreating the logo using CSS */
+        .logo-block {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-decoration: none;
+        }
+
+        .logo-main {
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            line-height: 1;
+        }
+
+        .logo-siddh {
+            color: var(--brand-orange);
+        }
+
+        .logo-icon {
+            width: 6px;
+            height: 22px;
+            background-color: var(--brand-grey);
+            margin: 0 4px;
+            display: inline-block;
+            position: relative;
+        }
+        .logo-icon::before, .logo-icon::after {
+            content: '';
+            position: absolute;
+            width: 2px;
+            background-color: var(--brand-grey);
+            bottom: 0;
+        }
+        .logo-icon::before { left: -4px; height: 16px; }
+        .logo-icon::after { right: -4px; height: 12px; }
+
+        .logo-ananta {
+            color: var(--brand-navy);
+        }
+
+        .logo-tm {
+            font-size: 0.6rem;
+            color: var(--brand-navy);
+            margin-left: 2px;
+            vertical-align: top;
+            margin-top: 2px;
+        }
+
+        .logo-sub {
+            font-family: var(--font-body);
+            font-size: 0.65rem;
+            letter-spacing: 4px;
+            color: var(--brand-navy);
+            margin-top: 2px;
+            margin-left: 2px;
+        }
+        
+        .logo-hindi {
+            font-family: var(--font-hindi);
+            font-size: 0.55rem;
+            color: var(--brand-tagline);
+            margin-top: 2px;
+            margin-left: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: var(--brand-navy);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--brand-orange);
+        }
+
+        .nav-rera {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            border-left: 1px solid #ddd;
+            padding-left: 15px;
+            line-height: 1.2;
+        }
+
+        .nav-rera strong {
+            color: var(--brand-navy);
+            display: block;
+        }
+
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            font-size: 1.5rem;
+            color: var(--brand-navy);
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* =========================================
+           RESPONSIVE TYPOGRAPHY & NAV
+           ========================================= */
+        @media (max-width: 992px) {
+            .nav-links {
+                display: none; /* Will be handled by JS mobile menu later */
+                position: absolute;
+                top: 90px;
+                left: 0;
+                width: 100%;
+                background-color: var(--bg-white);
+                flex-direction: column;
+                padding: 20px 0;
+                box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-rera {
+                border-left: none;
+                border-top: 1px solid #ddd;
+                padding-left: 0;
+                padding-top: 10px;
+                margin-top: 10px;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 2rem;
+            }
+            .logo-main {
+                font-size: 1.5rem;
+            }
+        }
+        
+        /* =========================================
+           PREPARING FOR HERO SECTION (Part 2)
+           ========================================= */
+        /* We will add the hero section styles in the next part */
+        
+    </style>
+</head>
+<body>
+
+    <!-- Navbar will go here in Part 2 -->
+         <!-- =========================================
+         PART 2: NAVIGATION BAR & HERO SECTION
+         ========================================= -->
+
+    <style>
+        /* --- Hero Section Styles --- */
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding-top: 90px; /* Offset for fixed navbar */
+            background-color: var(--brand-navy); /* Fallback */
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* High-quality aerial photograph of Indian plotted development/land */
+            background-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=2000&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            z-index: 1;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(31, 58, 95, 0.85), rgba(31, 58, 95, 0.6));
+            z-index: 2;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 3;
+            max-width: 900px;
+            padding: 0 20px;
+            color: var(--bg-white);
+        }
+
+        .hero-tagline {
+            font-family: var(--font-hindi);
+            font-size: 1.2rem;
+            color: var(--brand-orange);
+            margin-bottom: 1rem;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            color: var(--bg-white);
+            margin-bottom: 1.5rem;
+            line-height: 1.15;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero h1 span {
+            color: var(--brand-orange);
+            display: block;
+            font-style: italic;
+            font-size: 3.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .hero-categories {
+            font-size: 1.1rem;
+            color: #e0e0e0;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+
+        .hero-desc {
+            font-size: 1.1rem;
+            color: #f0f0f0;
+            max-width: 700px;
+            margin: 0 auto 2.5rem auto;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* --- Mobile Responsiveness for Hero --- */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            .hero h1 span {
+                font-size: 2.2rem;
+            }
+            .hero-categories {
+                font-size: 0.95rem;
+            }
+            .hero-desc {
+                font-size: 1rem;
+            }
+            .hero-buttons {
+                flex-direction: column;
+                width: 100%;
+                max-width: 300px;
+                margin: 0 auto;
+            }
+        }
+    </style>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <!-- CSS Logo Treatment -->
+            <a href="#" class="logo-block">
+                <div class="logo-main">
+                    <span class="logo-siddh">SIDDH</span>
+                    <span class="logo-icon"></span>
+                    <span class="logo-ananta">ANANTA</span>
+                    <span class="logo-tm">TM</span>
+                </div>
+                <div class="logo-sub">GROUP</div>
+                <div class="logo-hindi">सपने आपके शुरुआत हमारी</div>
+            </a>
+
+            <!-- Desktop Links -->
+            <div class="nav-links" id="navLinks">
+                <a href="#about">About</a>
+                <a href="#categories">Properties</a>
+                <a href="#investors">Investor Guide</a>
+                <a href="#faq">FAQs</a>
+                <a href="#contact" class="btn btn-primary" style="padding: 10px 20px;">Enquire Now</a>
+                
+                <!-- RERA Badge in Nav -->
+                <div class="nav-rera">
+                    <strong>RERA Registered</strong>
+                    RAJ/A/2025/13871
+                </div>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- SECTION 1: Hero / Brochure Cover -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <!-- Replace with actual tagline if needed, using Hindi font -->
+            <div class="hero-tagline">सपने आपके शुरुआत हमारी</div>
+            
+            <h1>
+                Land Today.
+                <span>Opportunities for Tomorrow.</span>
+            </h1>
+            
+            <div class="hero-categories">
+                Residential Plots &nbsp;|&nbsp; Farmhouses &nbsp;|&nbsp; Industrial Land &nbsp;|&nbsp; Agricultural Land
+            </div>
+            
+            <p class="hero-desc">
+                Helping buyers and investors explore suitable land opportunities with transparent information, guided site visits, and professional assistance at every step.
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="#categories" class="btn btn-primary">Explore Properties</a>
+                <a href="#contact" class="btn btn-secondary">Contact Our Team</a>
+            </div>
+        </div>
+    </section>
+
+        <!-- =========================================
+         PART 3: ABOUT, LEADERSHIP & WHY CHOOSE US
+         ========================================= -->
+
+    <style>
+        /* --- Shared Section Styles --- */
+        .section-padding {
+            padding: var(--section-padding);
+        }
+        
+        .bg-white {
+            background-color: var(--bg-white);
+        }
+
+        /* --- Section 2: About --- */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .about-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            font-size: 1.05rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .about-features {
+            margin-top: 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .about-feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .about-feature-item i {
+            color: var(--brand-orange);
+            font-size: 1.5rem;
+            margin-top: 5px;
+        }
+
+        .about-feature-item h4 {
+            font-family: var(--font-body);
+            font-size: 1rem;
+            color: var(--brand-navy);
+            margin-bottom: 0.3rem;
+        }
+
+        /* --- Section 3: Leadership --- */
+        .leadership-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .founder-card {
+            background: var(--bg-white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            border-top: 4px solid var(--brand-orange);
+        }
+
+        .founder-img-placeholder {
+            width: 100%;
+            height: 300px;
+            background-color: #e0e0e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--brand-grey);
+            font-size: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .founder-img-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+        }
+
+        .founder-info {
+            padding: 30px;
+        }
+
+        .founder-name {
+            font-size: 1.8rem;
+            color: var(--brand-navy);
+            margin-bottom: 0.2rem;
+        }
+
+        .founder-designation {
+            font-family: var(--font-body);
+            color: var(--brand-orange);
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+        }
+
+        .founder-bg {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .founder-message {
+            font-style: italic;
+            color: var(--brand-tagline);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            position: relative;
+        }
+
+        .founder-message::before {
+            content: '"';
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            color: rgba(245, 130, 32, 0.2);
+            position: absolute;
+            top: -15px;
+            left: -10px;
+        }
+
+        .joint-message {
+            background-color: var(--bg-ivory);
+            padding: 40px;
+            border-radius: 8px;
+            border-left: 5px solid var(--brand-navy);
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .joint-message h3 {
+            font-family: var(--font-body);
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 1rem;
+            color: var(--brand-navy);
+        }
+
+        .joint-message p {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            color: var(--text-charcoal);
+            font-style: italic;
+        }
+
+        /* --- Section 4: Why Choose Us --- */
+        .why-choose-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: var(--bg-white);
+            padding: 40px 30px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+            transition: var(--transition);
+            border: 1px solid transparent;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+            border-color: rgba(245, 130, 32, 0.3);
+        }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background-color: rgba(31, 58, 95, 0.05);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px auto;
+            color: var(--brand-navy);
+            font-size: 1.8rem;
+            transition: var(--transition);
+        }
+
+        .feature-card:hover .feature-icon {
+            background-color: var(--brand-orange);
+            color: var(--bg-white);
+        }
+
+        .feature-card h3 {
+            font-family: var(--font-body);
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .feature-card p {
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        /* --- Responsive Adjustments --- */
+        @media (max-width: 992px) {
+            .about-grid, .leadership-grid {
+                grid-template-columns: 1fr;
+            }
+            .about-image {
+                height: 400px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+            .founder-info {
+                padding: 20px;
+            }
+        }
+    </style>
+
+    <!-- SECTION 2: About the Company -->
+    <section class="section-padding bg-white" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <!-- Image: Professional Indian real estate meeting or land survey -->
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1000&auto=format&fit=crop" alt="Real estate professionals reviewing property documents">
+                </div>
+                <div class="about-text">
+                    <h2>Building Trust Through <br><span class="brand-accent">Better Land Opportunities</span></h2>
+                    <p>Siddhiananta Real Estate Group is dedicated to helping individuals, families, and businesses explore suitable land opportunities across India. We understand that purchasing land is a significant decision, which is why we focus on providing clear, transparent, and relevant property information.</p>
+                    <p>Our business philosophy is rooted in customer-oriented assistance and honest communication. We do not believe in aggressive sales tactics; instead, we work to understand your specific requirements and present opportunities that align with your goals.</p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature-item">
+                            <i class="fas fa-eye"></i>
+                            <div>
+                                <h4>Our Vision</h4>
+                                <p>To be a trusted facilitator for land buyers by promoting transparency in property dealings.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature-item">
+                            <i class="fas fa-bullseye"></i>
+                            <div>
+                                <h4>Our Mission</h4>
+                                <p>To assist buyers with accurate information and guidance so they can make informed decisions.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Leadership Behind the Vision -->
+    <section class="section-padding" id="leadership">
+        <div class="container">
+            <h2 class="section-title">Leadership Behind the Vision</h2>
+            <p class="section-subtitle">Guiding Siddhiananta Real Estate Group with a commitment to integrity and customer-focused service.</p>
+
+            <div class="leadership-grid">
+                <!-- Founder 1 -->
+                <div class="founder-card">
+                    <div class="founder-img-placeholder">
+                        <!-- REPLACE WITH ACTUAL FOUNDER PHOTO -->
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=500&auto=format&fit=crop" alt="[Founder 1 Name] - Placeholder">
+                    </div>
+                    <div class="founder-info">
+                        <h3 class="founder-name">[Founder Name 1]</h3>
+                        <div class="founder-designation">[Founder / Managing Director]</div>
+                        <p class="founder-bg"><strong>Background:</strong> [Professional Background Placeholder - e.g., 15+ years in real estate development and land acquisition.]</p>
+                        <p class="founder-message">[Personal Message Placeholder - e.g., "Our goal is to simplify the land buying process by providing accurate information and honest guidance to every client."]</p>
+                    </div>
+                </div>
+
+                <!-- Founder 2 -->
+                <div class="founder-card">
+                    <div class="founder-img-placeholder">
+                        <!-- REPLACE WITH ACTUAL FOUNDER PHOTO -->
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=500&auto=format&fit=crop" alt="[Founder 2 Name] - Placeholder">
+                    </div>
+                    <div class="founder-info">
+                        <h3 class="founder-name">[Founder Name 2]</h3>
+                        <div class="founder-designation">[Co-Founder / Director]</div>
+                        <p class="founder-bg"><strong>Background:</strong> [Professional Background Placeholder - e.g., Expertise in legal documentation, property compliance, and land records.]</p>
+                        <p class="founder-message">[Personal Message Placeholder - e.g., "We ensure that every property we discuss has been reviewed for basic documentation, giving our clients peace of mind."]</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Joint Message -->
+            <div class="joint-message">
+                <h3>A Joint Message from Our Founders</h3>
+                <p>"We believe that land is more than just a commodity; it is the foundation of your future. Our commitment at Siddhiananta is to stand by you with transparent information and dedicated assistance, ensuring your journey to land ownership is smooth and well-informed."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: Why Choose Siddhiananta? -->
+    <section class="section-padding bg-white" id="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose Siddhiananta?</h2>
+            <p class="section-subtitle">We focus on providing a professional, transparent, and supportive experience for every buyer.</p>
+
+            <div class="why-choose-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-file-contract"></i></div>
+                    <h3>Transparent Information</h3>
+                    <p>We share available property details openly, helping you understand the land status and applicable conditions.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>Customer-Focused Assistance</h3>
+                    <p>Our team prioritizes your requirements and works to address your queries throughout the buying journey.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-map-marked-alt"></i></div>
+                    <h3>Site Visit Coordination</h3>
+                    <p>We help arrange site visits so you can personally inspect the land, its surroundings, and accessibility.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-folder-open"></i></div>
+                    <h3>Documentation Guidance</h3>
+                    <p>We guide you on the standard documents required for property verification and registration processes.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-search-location"></i></div>
+                    <h3>Requirement Understanding</h3>
+                    <p>We take the time to understand your purpose (personal, business, or investment) to suggest relevant options.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-comments"></i></div>
+                    <h3>Clear Communication</h3>
+                    <p>We maintain straightforward and clear communication, ensuring you are never left with unanswered questions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+        <!-- =========================================
+         PART 4: PROPERTY CATEGORIES & LOCATION
+         ========================================= -->
+
+    <style>
+        /* --- Section 5: Property Categories --- */
+        .category-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background: var(--bg-white);
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .category-card:nth-child(even) {
+            grid-template-columns: 1fr 1fr; /* Alternate layout can be added here if needed */
+        }
+
+        .category-img {
+            position: relative;
+            min-height: 400px;
+        }
+
+        .category-img img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .category-info {
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .category-info h3 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: var(--brand-navy);
+        }
+
+        .category-desc {
+            font-size: 1.05rem;
+            color: var(--text-light);
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .category-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .detail-item {
+            font-size: 0.9rem;
+            color: var(--text-charcoal);
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .detail-item i {
+            color: var(--brand-orange);
+            margin-top: 3px;
+        }
+
+        /* --- Section 6: Location & Connectivity --- */
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 40px;
+            align-items: stretch;
+        }
+
+        .map-placeholder {
+            background-color: #e5e5e5;
+            border-radius: 12px;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-light);
+            position: relative;
+            overflow: hidden;
+            border: 2px dashed #ccc;
+        }
+
+        .map-placeholder i {
+            font-size: 4rem;
+            color: var(--brand-grey);
+            margin-bottom: 15px;
+        }
+
+        .map-placeholder p {
+            font-weight: 500;
+            font-family: var(--font-body);
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .connectivity-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .connectivity-card {
+            background: var(--bg-white);
+            padding: 20px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            transition: var(--transition);
+        }
+
+        .connectivity-card:hover {
+            transform: translateX(5px);
+            border-left: 3px solid var(--brand-orange);
+        }
+
+        .conn-icon {
+            width: 50px;
+            height: 50px;
+            background-color: rgba(31, 58, 95, 0.05);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            color: var(--brand-navy);
+            flex-shrink: 0;
+        }
+
+        .conn-text h4 {
+            font-family: var(--font-body);
+            font-size: 1rem;
+            margin-bottom: 3px;
+            color: var(--brand-navy);
+        }
+
+        .conn-text p {
+            font-size: 0.85rem;
+            margin: 0;
+            color: var(--text-light);
+        }
+
+        /* --- Responsive Adjustments --- */
+        @media (max-width: 992px) {
+            .category-card {
+                grid-template-columns: 1fr;
+            }
+            .category-img {
+                min-height: 300px;
+            }
+            .category-info {
+                padding: 30px;
+            }
+            .location-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .category-details {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <!-- SECTION 5: Our Property Categories -->
+    <section class="section-padding bg-white" id="categories">
+        <div class="container">
+            <h2 class="section-title">Explore Land Opportunities</h2>
+            <p class="section-subtitle">We deal in four major property categories, each with its own distinct advantages and requirements. Here is what you should consider for each.</p>
+
+            <!-- CARD 1: Residential Plots -->
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1000&auto=format&fit=crop" alt="Residential plotted development with wide roads">
+                </div>
+                <div class="category-info">
+                    <h3>Residential Plots</h3>
+                    <p class="category-desc">Land opportunities for individuals and families considering residential property ownership.</p>
+                    <div class="category-details">
+                        <div class="detail-item"><i class="fas fa-ruler-combined"></i> <span><strong>Plot Sizes:</strong> Varies by layout</span></div>
+                        <div class="detail-item"><i class="fas fa-map-pin"></i> <span><strong>Location:</strong> Urban & semi-urban</span></div>
+                        <div class="detail-item"><i class="fas fa-road"></i> <span><strong>Connectivity:</strong> Check access roads</span></div>
+                        <div class="detail-item"><i class="fas fa-drafting-compass"></i> <span><strong>Layout Info:</strong> Approved plans</span></div>
+                        <div class="detail-item"><i class="fas fa-city"></i> <span><strong>Infrastructure:</strong> Utilities status</span></div>
+                        <div class="detail-item"><i class="fas fa-file-alt"></i> <span><strong>Approvals:</strong> Verify applicable NOCs</span></div>
+                    </div>
+                    <a href="#contact" class="btn btn-navy" style="align-self: flex-start;">Know More</a>
+                </div>
+            </div>
+
+            <!-- CARD 2: Farmhouse Land -->
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1000&auto=format&fit=crop" alt="Rural farmhouse land with greenery">
+                </div>
+                <div class="category-info">
+                    <h3>Farmhouse Land</h3>
+                    <p class="category-desc">Land opportunities for buyers interested in rural retreats and farmhouse-style living, subject to applicable permissions.</p>
+                    <div class="category-details">
+                        <div class="detail-item"><i class="fas fa-ruler-combined"></i> <span><strong>Land Area:</strong> Typically larger parcels</span></div>
+                        <div class="detail-item"><i class="fas fa-tint"></i> <span><strong>Water Availability:</strong> Well/Borewell status</span></div>
+                        <div class="detail-item"><i class="fas fa-road"></i> <span><strong>Road Access:</strong> Approach road width</span></div>
+                        <div class="detail-item"><i class="fas fa-bolt"></i> <span><strong>Electricity:</strong> Connection availability</span></div>
+                        <div class="detail-item"><i class="fas fa-tree"></i> <span><strong>Land Classification:</strong> Agricultural/Farm</span></div>
+                        <div class="detail-item"><i class="fas fa-hard-hat"></i> <span><strong>Construction:</strong> Local permissions needed</span></div>
+                    </div>
+                    <a href="#contact" class="btn btn-navy" style="align-self: flex-start;">Know More</a>
+                </div>
+            </div>
+
+            <!-- CARD 3: Industrial Land -->
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8ed7c813a1?q=80&w=1000&auto=format&fit=crop" alt="Industrial warehouse and logistics park">
+                </div>
+                <div class="category-info">
+                    <h3>Industrial Land</h3>
+                    <p class="category-desc">Land opportunities for entrepreneurs, manufacturers, logistics operators and industrial businesses.</p>
+                    <div class="category-details">
+                        <div class="detail-item"><i class="fas fa-industry"></i> <span><strong>Industrial Zoning:</strong> Designated zones</span></div>
+                        <div class="detail-item"><i class="fas fa-expand-arrows-alt"></i> <span><strong>Plot Sizes:</strong> Large-scale parcels</span></div>
+                        <div class="detail-item"><i class="fas fa-road"></i> <span><strong>Highway Connectivity:</strong> Proximity to NH/SH</span></div>
+                        <div class="detail-item"><i class="fas fa-bolt"></i> <span><strong>Electricity:</strong> Heavy load capacity</span></div>
+                        <div class="detail-item"><i class="fas fa-water"></i> <span><strong>Water/Drainage:</strong> Infrastructure check</span></div>
+                        <div class="detail-item"><i class="fas fa-file-signature"></i> <span><strong>Permissions:</strong> Authority clearances</span></div>
+                    </div>
+                    <a href="#contact" class="btn btn-navy" style="align-self: flex-start;">Know More</a>
+                </div>
+            </div>
+
+            <!-- CARD 4: Agricultural Land -->
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&w=1000&auto=format&fit=crop" alt="Agricultural farmland with crops">
+                </div>
+                <div class="category-info">
+                    <h3>Agricultural Land</h3>
+                    <p class="category-desc">Land opportunities for eligible agricultural buyers and farming-related purposes.</p>
+                    <div class="category-details">
+                        <div class="detail-item"><i class="fas fa-file-alt"></i> <span><strong>Land Records:</strong> Khasra/Khata check</span></div>
+                        <div class="detail-item"><i class="fas fa-mountain"></i> <span><strong>Soil & Terrain:</strong> Suitability check</span></div>
+                        <div class="detail-item"><i class="fas fa-tint"></i> <span><strong>Irrigation:</strong> Canal/Borewell access</span></div>
+                        <div class="detail-item"><i class="fas fa-road"></i> <span><strong>Road Access:</strong> Farm road connectivity</span></div>
+                        <div class="detail-item"><i class="fas fa-user-check"></i> <span><strong>Eligibility:</strong> Buyer status required</span></div>
+                        <div class="detail-item"><i class="fas fa-exchange-alt"></i> <span><strong>Conversion:</strong> Restrictions apply</span></div>
+                    </div>
+                    <a href="#contact" class="btn btn-navy" style="align-self: flex-start;">Know More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: Location & Connectivity -->
+    <section class="section-padding" id="location">
+        <div class="container">
+            <h2 class="section-title">Location Matters</h2>
+            <p class="section-subtitle">Connectivity and surrounding infrastructure play a crucial role in land value. Here is what we look at when evaluating opportunities.</p>
+
+            <div class="location-grid">
+                <!-- Map Placeholder -->
+                <div class="map-placeholder">
+                    <i class="fas fa-map"></i>
+                    <p><strong>Interactive Map Placeholder</strong><br><br>Embed a Google Map here showing the specific project location, nearby highways, and key landmarks.</p>
+                </div>
+
+                <!-- Connectivity Grid -->
+                <div class="connectivity-list">
+                    <div class="connectivity-card">
+                        <div class="conn-icon"><i class="fas fa-road"></i></div>
+                        <div class="conn-text">
+                            <h4>Nearby Highways</h4>
+                            <p>Proximity to National Highways (NH) and State Highways (SH) for easy transport.</p>
+                        </div>
+                    </div>
+                    <div class="connectivity-card">
+                        <div class="conn-icon"><i class="fas fa-train"></i></div>
+                        <div class="conn-text">
+                            <h4>Railway Connectivity</h4>
+                            <p>Distance to the nearest railway station and major junctions.</p>
+                        </div>
+                    </div>
+                    <div class="connectivity-card">
+                        <div class="conn-icon"><i class="fas fa-plane"></i></div>
+                        <div class="conn-text">
+                            <h4>Airport Connectivity</h4>
+                            <p>Access to domestic and international airports for business and travel.</p>
+                        </div>
+                    </div>
+                    <div class="connectivity-card">
+                        <div class="conn-icon"><i class="fas fa-hospital"></i></div>
+                        <div class="conn-text">
+                            <h4>Hospitals & Schools</h4>
+                            <p>Availability of essential social infrastructure in the vicinity.</p>
+                        </div>
+                    </div>
+                    <div class="connectivity-card">
+                        <div class="conn-icon"><i class="fas fa-store"></i></div>
+                        <div class="conn-text">
+                            <h4>Markets & Commercial Areas</h4>
+                            <p>Access to daily needs, markets, and growing commercial hubs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- =========================================
+         PART 5: MEASUREMENTS, DOCUMENTS & LEGAL
+         ========================================= -->
+
+    <style>
+        /* --- Section 7: Measurements --- */
+        .measurements-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: start;
+        }
+
+        .measurement-text h2 {
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
+            color: var(--brand-navy);
+        }
+
+        .measurement-text p {
+            font-size: 1.05rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .conversion-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--bg-white);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .conversion-table th, .conversion-table td {
+            padding: 18px 25px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        .conversion-table th {
+            background-color: var(--brand-navy);
+            color: var(--bg-white);
+            font-family: var(--font-body);
+            font-weight: 500;
+            font-size: 1.05rem;
+        }
+
+        .conversion-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .conversion-table td:first-child {
+            font-weight: 600;
+            color: var(--brand-navy);
+        }
+
+        .conversion-table tr:hover {
+            background-color: #fcfcfc;
+        }
+
+        .unit-notes {
+            background-color: var(--bg-ivory);
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 30px;
+            border-left: 4px solid var(--brand-orange);
+        }
+
+        .unit-notes p {
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+            color: var(--brand-tagline);
+        }
+
+        /* --- Section 8: Documents --- */
+        .documents-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+            margin-bottom: 40px;
+        }
+
+        .doc-item {
+            background: var(--bg-white);
+            padding: 25px;
+            border-radius: 8px;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            border-left: 3px solid transparent;
+            transition: var(--transition);
+        }
+
+        .doc-item:hover {
+            border-left-color: var(--brand-orange);
+            transform: translateX(5px);
+        }
+
+        .doc-item i {
+            color: var(--brand-navy);
+            font-size: 1.5rem;
+            margin-top: 3px;
+        }
+
+        .doc-item h4 {
+            font-family: var(--font-body);
+            font-size: 1rem;
+            margin-bottom: 5px;
+            color: var(--brand-navy);
+        }
+
+        .doc-item p {
+            font-size: 0.85rem;
+            margin: 0;
+            color: var(--text-light);
+        }
+
+        .legal-warning {
+            background-color: #FFF3E0; /* Soft warning orange */
+            border: 1px solid #FFCC80;
+            padding: 30px;
+            border-radius: 8px;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .legal-warning i {
+            color: #F57C00;
+            font-size: 2rem;
+            flex-shrink: 0;
+        }
+
+        .legal-warning p {
+            margin: 0;
+            color: #5D4037;
+            font-size: 1.05rem;
+            font-weight: 500;
+            line-height: 1.6;
+        }
+
+        /* --- Section 9: Legal Awareness --- */
+        .legal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .legal-card {
+            background: var(--bg-white);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+            border-top: 3px solid var(--brand-navy);
+        }
+
+        .legal-card h4 {
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+            color: var(--brand-navy);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .legal-card h4 i {
+            color: var(--brand-orange);
+        }
+
+        .legal-card p {
+            font-size: 0.95rem;
+            margin: 0;
+            color: var(--text-light);
+        }
+
+        /* --- Responsive Adjustments --- */
+        @media (max-width: 992px) {
+            .measurements-grid {
+                grid-template-columns: 1fr;
+            }
+            .conversion-table th, .conversion-table td {
+                padding: 15px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+
+    <!-- SECTION 7: Understanding Land Measurements -->
+    <section class="section-padding bg-white" id="measurements">
+        <div class="container">
+            <h2 class="section-title">Know Your Land Measurements</h2>
+            <p class="section-subtitle">Understanding local land units is crucial when evaluating property. Here is a simple guide to standard conversions.</p>
+
+            <div class="measurements-grid">
+                <div class="measurement-text">
+                    <h2>Standard Units & Conversions</h2>
+                    <p>In India, land is measured using a mix of standard metric units and traditional local units. The terminology can vary significantly from state to state.</p>
+                    <p>Before finalizing any property, always confirm the exact unit of measurement being used in the sale agreement and cross-check it with the official land records.</p>
+                    
+                    <div class="unit-notes">
+                        <p><strong>Note on Local Units:</strong></p>
+                        <p>• <strong>Gaj (Square Yard):</strong> Commonly used in North India (especially UP, Delhi NCR, Haryana).</p>
+                        <p>• <strong>Bigha:</strong> Highly variable. A Bigha in Rajasthan is different from a Bigha in Bihar or UP. Always ask for the standard square feet equivalent.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <table class="conversion-table">
+                        <thead>
+                            <tr>
+                                <th>Unit</th>
+                                <th>Equivalent</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1 Square Yard (Gaj)</td>
+                                <td>9 Square Feet</td>
+                            </tr>
+                            <tr>
+                                <td>1 Acre</td>
+                                <td>4,840 Square Yards</td>
+                            </tr>
+                            <tr>
+                                <td>1 Hectare</td>
+                                <td>≈ 2.471 Acres</td>
+                            </tr>
+                            <tr>
+                                <td>1 Square Metre</td>
+                                <td>≈ 10.764 Square Feet</td>
+                            </tr>
+                            <tr>
+                                <td>1 Bigha</td>
+                                <td>Varies by region (Ask for Sq. Ft.)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8: Important Property Documents -->
+    <section class="section-padding" id="documents">
+        <div class="container">
+            <h2 class="section-title">Documents Every Buyer Should Understand</h2>
+            <p class="section-subtitle">Thorough document verification is the most critical step in land purchase. Here is a checklist of documents you should be aware of.</p>
+
+            <div class="documents-grid">
+                <div class="doc-item">
+                    <i class="fas fa-scroll"></i>
+                    <div>
+                        <h4>Registered Title Deed</h4>
+                        <p>The primary document proving ownership.</p>
+                    </div>
+                </div>
+                <div class="doc-item">
+                    <i class="fas fa-history"></i>
+                    <div>
+                        <h4>Ownership History</h4>
+                        <p>Chain of previous title deeds.</p>
+                    </div>
+                </div>
+                <div class="doc-item">
+                    <i class="fas fa-file-invoice"></i>
+                    <div>
+                        <h4>Jamabandi / Record of Rights</h4>
+                        <p>Revenue records showing cultivator/owner status.</p>
+                    </div>
+                </div>
+                <div class="doc-item">
+                    <i class="fas fa-exchange-alt"></i>
+                    <div>
+                        <h4>Mutation Records</h4>
+                        <p>Proof that the property is registered in the current owner's name in govt records.</p>
+                    </div>
+                </div>
+                <div class="doc-item">
+                    <i class="fas fa-list-ol"></i>
+                    <div>
+                        <h4>Khasra and Khata Details</h4>
+                        <p>Survey numbers identifying the exact land parcel.</p>
+                    </div>
+                </div>
+                <div class="doc-item">
+                    <i class="fas fa-search-dollar"></i>
+                    <div>
+                        <h4>Encumbrance Certificate</h4>
+                        <p>Confirms if the land is free from legal or mortgage liabilities.</p>
+                    </div>
+                </div>
+                <div class="doc-item">
+                    <i class="fas fa-gavel"></i>
+                    <div>
+                        <h4>Litigation Checks</h4>
+                        <p>Verification that the land is not under any court dispute.</p>
+                    </div>
+                </div>
+                <div class="doc-item">
+                    <i class="fas fa-layer-group"></i>
+                    <div>
+                        <h4>Land-Use Classification</h4>
+                        <p>Defines what the land can be used for (Agri, Residential, Industrial).</p>
+                    </div>
+                </div>
+                <div class="doc-item">
+                    <i class="fas fa-drafting-compass"></i>
+                    <div>
+                        <h4>Approved Layout</h4>
+                        <p>For plotted developments, the sanctioned layout plan.</p>
+                    </div>
+                </div>
+                <div class="doc-item">
+                    <i class="fas fa-stamp"></i>
+                    <div>
+                        <h4>Relevant NOCs</h4>
+                        <p>No Objection Certificates from authorities (electricity, water, etc.).</p>
+                    </div>
+                </div>
+                <div class="doc-item">
+                    <i class="fas fa-route"></i>
+                    <div>
+                        <h4>Right-of-Way Documents</h4>
+                        <p>Proof of legal access to the land from the main road.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="legal-warning">
+                <i class="fas fa-exclamation-triangle"></i>
+                <p>Buyers should independently verify ownership, title, land records, approvals and legal status through the relevant authorities and a qualified property lawyer. Revenue records alone may not establish conclusive ownership.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 9: Legal and Regulatory Awareness -->
+    <section class="section-padding bg-white" id="legal">
+        <div class="container">
+            <h2 class="section-title">Make an Informed Property Decision</h2>
+            <p class="section-subtitle">Understanding the basic legal framework helps you ask the right questions and avoid future complications.</p>
+
+            <div class="legal-grid">
+                <div class="legal-card">
+                    <h4><i class="fas fa-building"></i> RERA & Its Applicability</h4>
+                    <p>The Real Estate (Regulation and Development) Act (RERA) protects buyers. It generally applies to projects involving the sale of plots, apartments, or buildings. Always verify if a project is RERA registered on the respective state's RERA portal.</p>
+                </div>
+                <div class="legal-card">
+                    <h4><i class="fas fa-map"></i> Land-Use Classification</h4>
+                    <p>Land is classified for specific purposes (e.g., Agricultural, Residential, Commercial, Industrial). You cannot construct a residential house on agricultural land without obtaining formal land-use conversion approval from the local authority.</p>
+                </div>
+                <div class="legal-card">
+                    <h4><i class="fas fa-user-shield"></i> Agricultural Land Eligibility</h4>
+                    <p>Purchasing agricultural land often has restrictions based on state laws. In some states, only farmers/agriculturists can buy it. NRIs and non-farmers must check state-specific eligibility rules before proceeding.</p>
+                </div>
+                <div class="legal-card">
+                    <h4><i class="fas fa-file-invoice-dollar"></i> Stamp Duty & Registration</h4>
+                    <p>Stamp duty is a state tax paid on the property transaction. Registration is the formal process of recording the sale deed with the sub-registrar. Rates vary by state and property type.</p>
+                </div>
+                <div class="legal-card">
+                    <h4><i class="fas fa-check-double"></i> Sale Deed & Mutation</h4>
+                    <p>The Sale Deed is the legal document transferring ownership. Mutation is the process of updating the revenue records (like Khata/Jamabandi) to reflect the new owner's name.</p>
+                </div>
+                <div class="legal-card">
+                    <h4><i class="fas fa-city"></i> Development Authority Approvals</h4>
+                    <p>For plotted developments or construction, approvals from local development authorities (like JDA, ADA, etc.) are essential to ensure the layout complies with zoning and building bylaws.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- =========================================
+         PART 6: COST BREAKDOWN, INVESTOR GUIDE & PROCESS
+         ========================================= -->
+
+    <style>
+        /* --- Section 10: Cost Breakdown --- */
+        .cost-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: start;
+        }
+
+        .cost-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--bg-white);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .cost-table th, .cost-table td {
+            padding: 20px 25px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        .cost-table th {
+            background-color: var(--brand-navy);
+            color: var(--bg-white);
+            font-family: var(--font-body);
+            font-weight: 500;
+            font-size: 1.05rem;
+        }
+
+        .cost-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .cost-table td:first-child {
+            font-weight: 500;
+            color: var(--brand-navy);
+        }
+
+        .cost-table td:last-child {
+            text-align: right;
+            color: var(--text-light);
+            font-style: italic;
+        }
+
+        .cost-note {
+            background-color: #FFF8E1;
+            border-left: 4px solid #FFC107;
+            padding: 25px;
+            border-radius: 4px;
+            margin-top: 20px;
+        }
+
+        .cost-note h4 {
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            color: #B78103;
+            margin-bottom: 10px;
+        }
+
+        .cost-note p {
+            font-size: 0.95rem;
+            color: var(--text-charcoal);
+            margin: 0;
+        }
+
+        .cost-text h2 {
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
+            color: var(--brand-navy);
+        }
+
+        .cost-text p {
+            font-size: 1.05rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* --- Section 11: Investor Guide --- */
+        .investor-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .investor-card {
+            background: var(--bg-white);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+            border-bottom: 3px solid var(--brand-orange);
+            transition: var(--transition);
+        }
+
+        .investor-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+        }
+
+        .investor-card h4 {
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+            color: var(--brand-navy);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .investor-card h4 i {
+            color: var(--brand-orange);
+            background: rgba(245, 130, 32, 0.1);
+            padding: 8px;
+            border-radius: 4px;
+        }
+
+        .investor-card p {
+            font-size: 0.95rem;
+            margin: 0;
+            color: var(--text-light);
+        }
+
+        .investor-disclaimer {
+            background-color: var(--brand-navy);
+            color: var(--bg-white);
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.95rem;
+        }
+
+        /* --- Section 12: Process Timeline --- */
+        .timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: 40px auto 0 auto;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: #e0e0e0;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+        }
+
+        .timeline-container {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+
+        .timeline-container.left { left: 0; }
+        .timeline-container.right { left: 50%; }
+
+        .timeline-container::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: -10px;
+            background-color: var(--bg-white);
+            border: 4px solid var(--brand-orange);
+            top: 22px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .timeline-container.right::after {
+            left: -10px;
+        }
+
+        .timeline-content {
+            padding: 25px;
+            background-color: var(--bg-white);
+            position: relative;
+            border-radius: 8px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .timeline-content h4 {
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            color: var(--brand-navy);
+            margin-bottom: 8px;
+        }
+
+        .timeline-content p {
+            font-size: 0.95rem;
+            margin: 0;
+            color: var(--text-light);
+        }
+        
+        .timeline-step-num {
+            display: inline-block;
+            background: var(--brand-orange);
+            color: var(--bg-white);
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+        }
+
+        /* --- Responsive Adjustments --- */
+        @media (max-width: 992px) {
+            .cost-layout {
+                grid-template-columns: 1fr;
+            }
+            .timeline::after {
+                left: 31px;
+            }
+            .timeline-container {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            .timeline-container.right {
+                left: 0%;
+            }
+            .timeline-container::after {
+                left: 21px;
+                right: auto;
+            }
+            .timeline-container.right::after {
+                left: 21px;
+            }
+        }
+    </style>
+
+    <!-- SECTION 10: Complete Cost of Purchasing Land -->
+    <section class="section-padding bg-white" id="costs">
+        <div class="container">
+            <h2 class="section-title">Understand the Complete Cost</h2>
+            <p class="section-subtitle">The advertised price is just one part of the purchase. Here is a breakdown of the typical expenses involved in buying land.</p>
+
+            <div class="cost-layout">
+                <div class="cost-text">
+                    <h2>Look Beyond the Advertised Price</h2>
+                    <p>Many buyers focus only on the basic land price and are surprised by additional charges later. It is essential to calculate the total acquisition cost before committing.</p>
+                    <p>Government levies, legal fees, and development charges can add a significant percentage to your final outflow. Always ask for a complete cost estimate.</p>
+                    
+                    <div class="cost-note">
+                        <h4><i class="fas fa-info-circle"></i> Illustrative Rates Only</h4>
+                        <p>Stamp duty and registration charges vary by state, property location (urban/rural), and gender of the buyer. Always confirm the exact current rates with the Sub-Registrar's office or your legal advisor.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <table class="cost-table">
+                        <thead>
+                            <tr>
+                                <th>Expense Head</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Basic Land Price</td>
+                                <td>The quoted property value</td>
+                            </tr>
+                            <tr>
+                                <td>Stamp Duty</td>
+                                <td>State Government Tax</td>
+                            </tr>
+                            <tr>
+                                <td>Registration Charges</td>
+                                <td>Sub-Registrar Fees</td>
+                            </tr>
+                            <tr>
+                                <td>Brokerage</td>
+                                <td>If applicable</td>
+                            </tr>
+                            <tr>
+                                <td>Legal Verification</td>
+                                <td>Lawyer / Due Diligence fees</td>
+                            </tr>
+                            <tr>
+                                <td>Development Charges</td>
+                                <td>If applicable to the layout</td>
+                            </tr>
+                            <tr>
+                                <td>Utility Connections</td>
+                                <td>Water / Electricity setup</td>
+                            </tr>
+                            <tr>
+                                <td>Maintenance Charges</td>
+                                <td>If part of a gated layout</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 11: Investor's Guide -->
+    <section class="section-padding" id="investors">
+        <div class="container">
+            <h2 class="section-title">Think Beyond the Purchase Price</h2>
+            <p class="section-subtitle">For investors, land is a long-term asset. Evaluate these critical factors before making a commitment.</p>
+
+            <div class="investor-grid">
+                <div class="investor-card">
+                    <h4><i class="fas fa-map-marked-alt"></i> Location & Connectivity</h4>
+                    <p>Assess current road access and planned infrastructure projects. Proximity to economic hubs drives future demand.</p>
+                </div>
+                <div class="investor-card">
+                    <h4><i class="fas fa-chart-line"></i> Economic Activity</h4>
+                    <p>Is the area seeing industrial growth, commercial development, or tourism? Economic activity supports land value.</p>
+                </div>
+                <div class="investor-card">
+                    <h4><i class="fas fa-gavel"></i> Legal Ownership</h4>
+                    <p>Clear, undisputed title is non-negotiable. Never rely on verbal assurances; verify through legal channels.</p>
+                </div>
+                <div class="investor-card">
+                    <h4><i class="fas fa-ban"></i> Land-Use Restrictions</h4>
+                    <p>Understand what you can and cannot build. Zoning laws directly impact the utility and resale value of the land.</p>
+                </div>
+                <div class="investor-card">
+                    <h4><i class="fas fa-wallet"></i> Total Acquisition Cost</h4>
+                    <p>Factor in stamp duty, legal fees, and development charges. Your actual investment is higher than the quoted price.</p>
+                </div>
+                <div class="investor-card">
+                    <h4><i class="fas fa-clock"></i> Holding Costs</h4>
+                    <p>Land does not generate monthly income. Consider property tax, maintenance, and opportunity cost over the holding period.</p>
+                </div>
+                <div class="investor-card">
+                    <h4><i class="fas fa-exchange-alt"></i> Resale Potential & Liquidity</h4>
+                    <p>Land can take time to sell. Evaluate the demand for similar plots in the area and the ease of finding a buyer.</p>
+                </div>
+                <div class="investor-card">
+                    <h4><i class="fas fa-exclamation-triangle"></i> Market Risks</h4>
+                    <p>Land markets can be cyclical. Be prepared for fluctuations in value due to economic or regulatory changes.</p>
+                </div>
+            </div>
+
+            <div class="investor-disclaimer">
+                <p><strong>Investment Disclaimer:</strong> Land investments carry inherent risks. Appreciation, profitability, or resale returns are never guaranteed. Past performance of a region is not an indicator of future results. Investors should perform their own due diligence and consult financial advisors.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 12: Our Buying Assistance Process -->
+    <section class="section-padding bg-white" id="process">
+        <div class="container">
+            <h2 class="section-title">Your Property Journey, Step by Step</h2>
+            <p class="section-subtitle">We guide you through a structured process, ensuring you have the information you need at every stage.</p>
+
+            <div class="timeline">
+                <!-- Step 1 -->
+                <div class="timeline-container left">
+                    <div class="timeline-content">
+                        <span class="timeline-step-num">1</span>
+                        <h4>Understand Your Requirements</h4>
+                        <p>We discuss your budget, preferred location, property type, and intended use (personal, business, or investment).</p>
+                    </div>
+                </div>
+                <!-- Step 2 -->
+                <div class="timeline-container right">
+                    <div class="timeline-content">
+                        <span class="timeline-step-num">2</span>
+                        <h4>Shortlist Suitable Properties</h4>
+                        <p>Based on your criteria, we identify and share relevant land opportunities from our available listings.</p>
+                    </div>
+                </div>
+                <!-- Step 3 -->
+                <div class="timeline-container left">
+                    <div class="timeline-content">
+                        <span class="timeline-step-num">3</span>
+                        <h4>Share Property Information</h4>
+                        <p>We provide the available details, including layout plans, land records, and applicable approvals.</p>
+                    </div>
+                </div>
+                <!-- Step 4 -->
+                <div class="timeline-container right">
+                    <div class="timeline-content">
+                        <span class="timeline-step-num">4</span>
+                        <h4>Arrange a Site Visit</h4>
+                        <p>We coordinate a physical visit so you can inspect the land, its boundaries, and surrounding infrastructure.</p>
+                    </div>
+                </div>
+                <!-- Step 5 -->
+                <div class="timeline-container left">
+                    <div class="timeline-content">
+                        <span class="timeline-step-num">5</span>
+                        <h4>Support Document Coordination</h4>
+                        <p>We assist in collecting the necessary documents for your independent legal verification.</p>
+                    </div>
+                </div>
+                <!-- Step 6 -->
+                <div class="timeline-container right">
+                    <div class="timeline-content">
+                        <span class="timeline-step-num">6</span>
+                        <h4>Facilitate Pricing & Payment</h4>
+                        <p>We help facilitate discussions regarding the final price and outline the payment schedule.</p>
+                    </div>
+                </div>
+                <!-- Step 7 -->
+                <div class="timeline-container left">
+                    <div class="timeline-content">
+                        <span class="timeline-step-num">7</span>
+                        <h4>Proceed with Registration</h4>
+                        <p>Once your legal checks are complete, we guide you on the agreement and registration process.</p>
+                    </div>
+                </div>
+                <!-- Step 8 -->
+                <div class="timeline-container right">
+                    <div class="timeline-content">
+                        <span class="timeline-step-num">8</span>
+                        <h4>Post-Transaction Support</h4>
+                        <p>We provide agreed-upon support for the handover and initial coordination after registration.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- =========================================
+         PART 7: PROJECTS, INFRASTRUCTURE & FAQ
+         ========================================= -->
+
+    <style>
+        /* --- Section 13: Featured Projects --- */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .project-card {
+            background: var(--bg-white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .project-img {
+            position: relative;
+            height: 240px;
+        }
+
+        .project-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .project-tag {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: var(--brand-orange);
+            color: var(--bg-white);
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .project-info {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+            color: var(--brand-navy);
+        }
+
+        .project-location {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .project-details {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+            flex-grow: 1;
+        }
+
+        .project-details p {
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .project-details span {
+            font-weight: 600;
+            color: var(--brand-navy);
+        }
+
+        .project-price {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            color: var(--brand-orange);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        /* --- Section 14: Infrastructure --- */
+        .infra-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .infra-card {
+            background: var(--bg-white);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+            display: flex;
+            flex-direction: column;
+            border-left: 4px solid var(--brand-navy);
+        }
+
+        .infra-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .infra-card h4 {
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            color: var(--brand-navy);
+            margin: 0;
+        }
+
+        .infra-status {
+            font-size: 0.7rem;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .status-done {
+            background: #E8F5E9;
+            color: #2E7D32;
+        }
+
+        .status-plan {
+            background: #FFF3E0;
+            color: #E65100;
+        }
+
+        .infra-card p {
+            font-size: 0.9rem;
+            margin: 0;
+            color: var(--text-light);
+        }
+
+        /* --- Section 15: FAQ Accordion --- */
+        .faq-container {
+            max-width: 900px;
+            margin: 40px auto 0 auto;
+        }
+
+        .accordion-item {
+            background: var(--bg-white);
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            overflow: hidden;
+            border: 1px solid #eee;
+        }
+
+        .accordion-header {
+            width: 100%;
+            padding: 20px 25px;
+            background: none;
+            border: none;
+            text-align: left;
+            font-family: var(--font-body);
+            font-size: 1.05rem;
+            font-weight: 500;
+            color: var(--brand-navy);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+        }
+
+        .accordion-header:hover {
+            background-color: #fcfcfc;
+            color: var(--brand-orange);
+        }
+
+        .accordion-header i {
+            transition: transform 0.3s ease;
+            color: var(--brand-orange);
+        }
+
+        .accordion-header.active i {
+            transform: rotate(180deg);
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out;
+            background-color: #fcfcfc;
+        }
+
+        .accordion-content-inner {
+            padding: 0 25px 25px 25px;
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            border-top: 1px solid #f0f0f0;
+        }
+
+        /* --- Responsive Adjustments --- */
+        @media (max-width: 768px) {
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <!-- SECTION 13: Featured Projects -->
+    <section class="section-padding bg-white" id="projects">
+        <div class="container">
+            <h2 class="section-title">Explore Our Property Portfolio</h2>
+            <p class="section-subtitle">Browse a selection of our land opportunities. <br><em>(Note: The following are sample placeholders for demonstration purposes and do not represent actual current inventory).</em></p>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=800&auto=format&fit=crop" alt="Sample Residential Plot Project">
+                        <span class="project-tag">Residential</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>[Project Name]</h3>
+                        <div class="project-location"><i class="fas fa-map-marker-alt"></i> [Project Location]</div>
+                        <div class="project-details">
+                            <p><strong>Available Area:</strong> <span>[X Acres / Sq. Yds]</span></p>
+                            <p><strong>Plot Sizes:</strong> <span>[Plot Size Range]</span></p>
+                            <p><strong>Status:</strong> <span>[Development Status]</span></p>
+                            <p><strong>Approvals:</strong> <span>[Registration Details]</span></p>
+                        </div>
+                        <div class="project-price">[Price Placeholder]</div>
+                        <a href="#contact" class="btn btn-primary" style="width: 100%;">Book Site Visit</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=800&auto=format&fit=crop" alt="Sample Farmhouse Land Project">
+                        <span class="project-tag">Farmhouse</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>[Project Name]</h3>
+                        <div class="project-location"><i class="fas fa-map-marker-alt"></i> [Project Location]</div>
+                        <div class="project-details">
+                            <p><strong>Available Area:</strong> <span>[X Acres]</span></p>
+                            <p><strong>Plot Sizes:</strong> <span>[Plot Size]</span></p>
+                            <p><strong>Status:</strong> <span>[Development Status]</span></p>
+                            <p><strong>Approvals:</strong> <span>[Registration Details]</span></p>
+                        </div>
+                        <div class="project-price">[Price Placeholder]</div>
+                        <a href="#contact" class="btn btn-primary" style="width: 100%;">Book Site Visit</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1586528116311-ad8ed7c813a1?q=80&w=800&auto=format&fit=crop" alt="Sample Industrial Land Project">
+                        <span class="project-tag">Industrial</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>[Project Name]</h3>
+                        <div class="project-location"><i class="fas fa-map-marker-alt"></i> [Project Location]</div>
+                        <div class="project-details">
+                            <p><strong>Available Area:</strong> <span>[X Sq. Mtrs / Acres]</span></p>
+                            <p><strong>Plot Sizes:</strong> <span>[Plot Size]</span></p>
+                            <p><strong>Status:</strong> <span>[Development Status]</span></p>
+                            <p><strong>Approvals:</strong> <span>[Registration Details]</span></p>
+                        </div>
+                        <div class="project-price">[Price Placeholder]</div>
+                        <a href="#contact" class="btn btn-primary" style="width: 100%;">Book Site Visit</a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&w=800&auto=format&fit=crop" alt="Sample Agricultural Land Project">
+                        <span class="project-tag">Agricultural</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>[Project Name]</h3>
+                        <div class="project-location"><i class="fas fa-map-marker-alt"></i> [Project Location]</div>
+                        <div class="project-details">
+                            <p><strong>Available Area:</strong> <span>[X Bigha / Acres]</span></p>
+                            <p><strong>Plot Sizes:</strong> <span>[Plot Size]</span></p>
+                            <p><strong>Status:</strong> <span>[Development Status]</span></p>
+                            <p><strong>Approvals:</strong> <span>[Registration Details]</span></p>
+                        </div>
+                        <div class="project-price">[Price Placeholder]</div>
+                        <a href="#contact" class="btn btn-primary" style="width: 100%;">Book Site Visit</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 14: Infrastructure and Development -->
+    <section class="section-padding" id="infrastructure">
+        <div class="container">
+            <h2 class="section-title">What to Check on the Ground</h2>
+            <p class="section-subtitle">When visiting a site, inspect the actual infrastructure status. Distinguish between what is already completed and what is merely proposed.</p>
+
+            <div class="infra-grid">
+                <div class="infra-card">
+                    <div class="infra-header">
+                        <h4>Internal Roads</h4>
+                        <span class="infra-status status-done">Completed</span>
+                    </div>
+                    <p>Check the width, surface quality, and whether they are properly laid out as per the approved plan.</p>
+                </div>
+                <div class="infra-card">
+                    <div class="infra-header">
+                        <h4>Water Arrangements</h4>
+                        <span class="infra-status status-plan">Proposed</span>
+                    </div>
+                    <p>Verify if the water lines are laid and functional, or if you will need to rely on borewells/tankers initially.</p>
+                </div>
+                <div class="infra-card">
+                    <div class="infra-header">
+                        <h4>Electricity</h4>
+                        <span class="infra-status status-done">Completed</span>
+                    </div>
+                    <p>Check for the presence of poles, transformers, and whether residential/industrial connections are feasible.</p>
+                </div>
+                <div class="infra-card">
+                    <div class="infra-header">
+                        <h4>Drainage</h4>
+                        <span class="infra-status status-plan">Proposed</span>
+                    </div>
+                    <p>Look for stormwater drains. Ensure the land has a natural slope to prevent waterlogging during monsoons.</p>
+                </div>
+                <div class="infra-card">
+                    <div class="infra-header">
+                        <h4>Street Lighting</h4>
+                        <span class="infra-status status-done">Completed</span>
+                    </div>
+                    <p>Check if the internal roads have functional street lights or if they are planned for a later phase.</p>
+                </div>
+                <div class="infra-card">
+                    <div class="infra-header">
+                        <h4>Boundary Demarcation</h4>
+                        <span class="infra-status status-done">Completed</span>
+                    </div>
+                    <p>Ensure the plot corners are clearly marked with stones or fencing to avoid future disputes.</p>
+                </div>
+                <div class="infra-card">
+                    <div class="infra-header">
+                        <h4>Access Roads</h4>
+                        <span class="infra-status status-done">Completed</span>
+                    </div>
+                    <p>Confirm that there is legal, unobstructed right-of-way access from the main highway to your plot.</p>
+                </div>
+                <div class="infra-card">
+                    <div class="infra-header">
+                        <h4>Common Areas</h4>
+                        <span class="infra-status status-plan">Proposed</span>
+                    </div>
+                    <p>In gated layouts, check the status of parks, community halls, or green spaces as promised.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 15: Frequently Asked Questions -->
+    <section class="section-padding bg-white" id="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Answers to common questions about buying land in India.</p>
+
+            <div class="faq-container">
+                <!-- Q1 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        How can I verify land ownership?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>Ownership is primarily verified through the Registered Title Deed and revenue records (like Jamabandi or Khata). However, revenue records are not conclusive proof of title. You should engage a qualified property lawyer to conduct a title search and obtain an Encumbrance Certificate (EC) from the Sub-Registrar's office to check for prior mortgages or litigation.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Q2 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        What is the difference between agricultural and converted land?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>Agricultural land is designated for farming and related activities. Converted land (often called "residential" or "commercial" land) has received formal approval from the local development authority to be used for non-agricultural purposes, such as building houses or factories.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Q3 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Can I construct a farmhouse on agricultural land?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>Rules vary significantly by state. Many states allow a small percentage of agricultural land to be used for a farmhouse, subject to conditions like minimum land size and obtaining necessary permissions from the local panchayat or authority. It is crucial to check your state's specific land ceiling and construction laws.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Q4 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        What is RERA?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>The Real Estate (Regulation and Development) Act (RERA) is a central law aimed at protecting homebuyers and boosting investments in the real estate sector. It mandates that developers register their projects with the state RERA authority before advertising or selling, ensuring transparency regarding project timelines and approvals.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Q5 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        What additional expenses should I consider?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>Beyond the basic land price, you must budget for stamp duty, registration charges, legal fees for verification, brokerage (if applicable), development charges (for plotted layouts), utility connection fees, and any maintenance charges if the property is part of a gated community.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Q6 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Can I visit the property before purchasing?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>Yes, a physical site visit is highly recommended. It allows you to inspect the actual land conditions, boundary markings, road access, and surrounding infrastructure. Siddhiananta Real Estate Group coordinates site visits for interested buyers.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Q7 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        What documents should I receive after purchase?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>After registration, you should receive a certified copy of the Registered Sale Deed. Ensure that the mutation process is completed so the revenue records reflect your name. You should also collect the original receipts for stamp duty and registration fees.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Q8 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        What is the property registration process?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>The process involves drafting the sale deed, paying the applicable stamp duty and registration fees, and booking an appointment with the Sub-Registrar. Both buyer and seller (along with witnesses) must be present at the Sub-Registrar's office to sign the document and complete biometric verification.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Q9 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Can agricultural land be converted?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>Yes, agricultural land can often be converted to residential or commercial use, but this is subject to state-specific land revenue laws and urban planning regulations. The process involves applying to the local development authority or collector, paying conversion fees, and obtaining a formal conversion order.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Q10 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        What should an investor check before purchasing land?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>An investor should verify clear legal title, check land-use zoning, assess connectivity and infrastructure plans, evaluate the total acquisition cost, consider holding costs, and understand the market liquidity for resale in that specific area. Always perform independent due diligence.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- =========================================
+         PART 8: CONTACT, FOOTER & JAVASCRIPT
+         ========================================= -->
+
+    <style>
+        /* --- Section 16: Contact Form --- */
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 50px;
+            background: var(--bg-white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+        }
+
+        .contact-info-panel {
+            background-color: var(--brand-navy);
+            color: var(--bg-white);
+            padding: 50px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .contact-info-panel h3 {
+            color: var(--bg-white);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info-panel p {
+            color: #d0d0d0;
+            margin-bottom: 2rem;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .contact-item i {
+            color: var(--brand-orange);
+            font-size: 1.3rem;
+            margin-top: 4px;
+        }
+
+        .contact-item div strong {
+            display: block;
+            font-size: 1rem;
+            margin-bottom: 3px;
+        }
+
+        .contact-item div span {
+            font-size: 0.9rem;
+            color: #b0b0b0;
+        }
+
+        .whatsapp-btn {
+            background-color: #25D366;
+            color: white;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px 25px;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #1DAF54;
+            transform: translateY(-2px);
+        }
+
+        /* Form Styles */
+        .contact-form-panel {
+            padding: 50px 40px;
+        }
+
+        .contact-form-panel h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--brand-navy);
+        }
+
+        .demo-notice {
+            background-color: #FFF3E0;
+            color: #E65100;
+            padding: 10px 15px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--brand-navy);
+            margin-bottom: 8px;
+        }
+
+        .form-group input, 
+        .form-group select, 
+        .form-group textarea {
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            color: var(--text-charcoal);
+            transition: var(--transition);
+            background-color: #fafafa;
+        }
+
+        .form-group input:focus, 
+        .form-group select:focus, 
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--brand-orange);
+            background-color: var(--bg-white);
+            box-shadow: 0 0 0 3px rgba(245, 130, 32, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        /* --- Section 17: Footer --- */
+        .footer {
+            background-color: #12243B; /* Darker navy for footer */
+            color: #a0a0a0;
+            padding: 80px 0 30px 0;
+            font-size: 0.9rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .footer-brand .logo-main {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .footer-brand .logo-sub {
+            color: #fff;
+        }
+        
+        .footer-brand .logo-hindi {
+            color: #a0a0a0;
+            margin-bottom: 20px;
+        }
+
+        .footer-tagline {
+            color: var(--brand-orange);
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-style: italic;
+            margin-top: 20px;
+        }
+
+        .footer h4 {
+            color: var(--bg-white);
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--brand-orange);
+            padding-left: 5px;
+        }
+
+        .footer-contact p {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        
+        .footer-contact i {
+            color: var(--brand-orange);
+            margin-top: 3px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255,255,255,0.05);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            transition: var(--transition);
+        }
+
+        .social-icons a:hover {
+            background-color: var(--brand-orange);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-bottom-links a {
+            margin-left: 20px;
+            transition: var(--transition);
+        }
+
+        .footer-bottom-links a:hover {
+            color: var(--brand-orange);
+        }
+        
+        .footer-rera {
+            margin-top: 15px;
+            display: inline-block;
+            background: rgba(245, 130, 32, 0.1);
+            color: var(--brand-orange);
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        /* --- Back to Top Button --- */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background-color: var(--brand-orange);
+            color: var(--bg-white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            z-index: 999;
+            box-shadow: 0 4px 15px rgba(245, 130, 32, 0.4);
+            border: none;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: #d97219;
+            transform: translateY(-5px);
+        }
+
+        /* --- Responsive Adjustments --- */
+        @media (max-width: 992px) {
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            .footer-bottom-links a {
+                margin: 0 10px;
+            }
+        }
+        
+        /* --- Print Friendly Styles --- */
+        @media print {
+            .navbar, .hero-buttons, .back-to-top, .contact-form-panel, .social-icons, .menu-toggle {
+                display: none !important;
+            }
+            body {
+                background-color: #fff;
+                color: #000;
+            }
+            .section-padding {
+                padding: 20px 0;
+            }
+            .category-card, .project-card, .founder-card {
+                break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+            .hero {
+                height: auto;
+                min-height: 400px;
+                background: #142A3B !important;
+                padding: 50px 20px;
+            }
+        }
+    </style>
+
+    <!-- SECTION 16: Enquiry and Contact -->
+    <section class="section-padding" id="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Find the Right Land Opportunity for You</h2>
+            <p class="section-subtitle">Share your requirements and our team will get in touch to assist you.</p>
+
+            <div class="contact-wrapper">
+                <!-- Contact Info -->
+                <div class="contact-info-panel">
+                    <div>
+                        <h3>Get in Touch</h3>
+                        <p>We are here to answer your questions and help you explore suitable land options.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-phone-alt"></i>
+                                <div>
+                                    <strong>Call Us</strong>
+                                    <span>[+91 XXXXX XXXXX]</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <strong>Email Us</strong>
+                                    <span>[email@example.com]</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <strong>Office Address</strong>
+                                    <span>[Office Address Placeholder]<br>Rajasthan, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="whatsapp-btn" onclick="alert('This is a demo. WhatsApp link will be connected here.')">
+                        <i class="fab fa-whatsapp" style="font-size: 1.4rem;"></i> Enquire on WhatsApp
+                    </button>
+                </div>
+
+                <!-- Enquiry Form -->
+                <div class="contact-form-panel">
+                    <h3>Send an Enquiry</h3>
+                    <div class="demo-notice">
+                        <i class="fas fa-info-circle"></i>
+                        <span><strong>Front-end Demo:</strong> This form does not submit data. Connect to a backend or form service (e.g., Formspree) to activate.</span>
+                    </div>
+
+                    <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Demo Form: Your enquiry would be submitted here.');">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" placeholder="Your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="mobile">Mobile Number *</label>
+                                <input type="tel" id="mobile" name="mobile" placeholder="+91 XXXXX XXXXX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="property_type">Preferred Property Type</label>
+                                <select id="property_type" name="property_type">
+                                    <option value="">Select Type</option>
+                                    <option value="residential">Residential Plots</option>
+                                    <option value="farmhouse">Farmhouse Land</option>
+                                    <option value="industrial">Industrial Land</option>
+                                    <option value="agricultural">Agricultural Land</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="budget">Budget Range</label>
+                                <select id="budget" name="budget">
+                                    <option value="">Select Budget</option>
+                                    <option value="under-25L">Under ₹25 Lakhs</option>
+                                    <option value="25L-50L">₹25 - ₹50 Lakhs</option>
+                                    <option value="50L-1Cr">₹50 Lakhs - ₹1 Crore</option>
+                                    <option value="above-1Cr">Above ₹1 Crore</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="purpose">Purpose</label>
+                                <select id="purpose" name="purpose">
+                                    <option value="">Select Purpose</option>
+                                    <option value="personal">Personal Use</option>
+                                    <option value="business">Business</option>
+                                    <option value="investment">Investment</option>
+                                </select>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="location">Preferred Location</label>
+                                <input type="text" id="location" name="location" placeholder="City, District, or Region">
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="message">Message / Specific Requirements</label>
+                                <textarea id="message" name="message" placeholder="Tell us about plot size, timeline, etc."></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Submit Enquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 17: Footer & Back Cover -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <div class="logo-main">
+                        <span class="logo-siddh">SIDDH</span>
+                        <span class="logo-icon" style="background-color: #fff;"></span>
+                        <span class="logo-ananta" style="color: #fff;">ANANTA</span>
+                        <span class="logo-tm" style="color: #fff;">TM</span>
+                    </div>
+                    <div class="logo-sub" style="letter-spacing: 4px;">GROUP</div>
+                    <div class="logo-hindi">सपने आपके शुरुआत हमारी</div>
+                    
+                    <div class="footer-rera">RERA No. RAJ/A/2025/13871</div>
+                    
+                    <p class="footer-tagline">"Let's build your next opportunity on the right foundation."</p>
+                </div>
+
+                <!-- Links 1 -->
+                <div>
+                    <h4>Property Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="#categories">Residential Plots</a></li>
+                        <li><a href="#categories">Farmhouse Land</a></li>
+                        <li><a href="#categories">Industrial Land</a></li>
+                        <li><a href="#categories">Agricultural Land</a></li>
+                    </ul>
+                </div>
+
+                <!-- Links 2 -->
+                <div>
+                    <h4>Quick Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#investors">Investor Guide</a></li>
+                        <li><a href="#faq">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-phone-alt"></i> [+91 XXXXX XXXXX]</p>
+                    <p><i class="fas fa-envelope"></i> [email@example.com]</p>
+                    <p><i class="fas fa-globe"></i> [www.yourwebsite.com]</p>
+                    <p><i class="fas fa-map-marker-alt"></i> [Office Address Placeholder]<br>Rajasthan, India</p>
+                    
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div>
+                    &copy; 2024 Siddhiananta Real Estate Group. All Rights Reserved.
+                </div>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Legal Disclaimer</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- =========================================
+         JAVASCRIPT
+         ========================================= -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // 1. Mobile Menu Toggle
+            const menuToggle = document.getElementById('menuToggle');
+            const navLinks = document.getElementById('navLinks');
+            const icon = menuToggle.querySelector('i');
+
+            if (menuToggle && navLinks) {
+                menuToggle.addEventListener('click', () => {
+                    navLinks.classList.toggle('active');
+                    if (navLinks.classList.contains('active')) {
+                        icon.classList.remove('fa-bars');
+                        icon.classList.add('fa-times');
+                    } else {
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                    }
+                });
+
+                // Close mobile menu when a link is clicked
+                navLinks.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        navLinks.classList.remove('active');
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                    });
+                });
+            }
+
+            // 2. FAQ Accordion
+            const accordionHeaders = document.querySelectorAll('.accordion-header');
+            
+            accordionHeaders.forEach(header => {
+                header.addEventListener('click', function() {
+                    // Toggle active class on the header
+                    this.classList.toggle('active');
+                    
+                    // Get the content panel
+                    const content = this.nextElementSibling;
+                    
+                    // If it's open, set max-height to scrollHeight to animate
+                    if (this.classList.contains('active')) {
+                        content.style.maxHeight = content.scrollHeight + 'px';
+                    } else {
+                        content.style.maxHeight = null;
+                    }
+                    
+                    // Optional: Close other accordion items when one is opened
+                    /*
+                    accordionHeaders.forEach(otherHeader => {
+                        if (otherHeader !== this) {
+                            otherHeader.classList.remove('active');
+                            otherHeader.nextElementSibling.style.maxHeight = null;
+                        }
+                    });
+                    */
+                });
+            });
+
+            // 3. Back to Top Button
+            const backToTopBtn = document.getElementById('backToTop');
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 300) {
+                    backToTopBtn.classList.add('show');
+                } else {
+                    backToTopBtn.classList.remove('show');
+                }
+            });
+
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            // 4. Navbar Scroll Effect (Optional: adds shadow when scrolled)
+            const navbar = document.querySelector('.navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
+                } else {
+                    navbar.style.boxShadow = '0 2px 10px rgba(0,0,0,0.05)';
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
